@@ -1,0 +1,16 @@
+.App {
+  text-align: center;
+}
+
+
+.MyAPP .welcome-text{
+  text-align:left;
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+}
+.App-HomePage {
+  text-align : left;
+}
+
